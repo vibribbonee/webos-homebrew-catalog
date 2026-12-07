@@ -13,14 +13,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.5.0",
+        "version": "0.6.0",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.5.0/com.spinoff.lumahome_0.5.0_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.6.0/com.spinoff.lumahome_0.6.0_all.ipk",
         "ipkHash": {
-          "sha256": "1a8b31578ed728a11b88f6364c9ce83d8201d8fd444f39bff45561274e01da97"
+          "sha256": "3beb4e7659de3dec4762204f227e89b23d330a6eb70a1894fae83174bfe58735"
         },
         "appDescription": "Home Assistant launcher and overlays"
       }
@@ -32,14 +32,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.5.0",
+        "version": "0.6.0",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.5.0/com.spinoff.lumahome.overlay_0.5.0_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.6.0/com.spinoff.lumahome.overlay_0.6.0_all.ipk",
         "ipkHash": {
-          "sha256": "8f8adf91b04521355ad8435f24ffd587af938e417abc2cc5e2d65178155769ee"
+          "sha256": "fab514ed8ff9e10571600d681c709dfca496cc3bfbf00be4d9f1911f01f3339b"
         },
         "appDescription": "Home Assistant launcher and overlays"
       }
