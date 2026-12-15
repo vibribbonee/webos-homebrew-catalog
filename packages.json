@@ -5,7 +5,7 @@
       "title": "Luma Home",
       "repository": "vibribbonee/luma-home-webos",
       "icon": "src/com.spinoff.lumahome/icon.png",
-      "description": "Home Assistant launcher and overlays",
+      "description": "Launcher for your apps and HDMI inputs, with room controls. Links with LumaX on a Google TV Streamer; Home Assistant optional.",
       "prerelease": true
     },
     {
@@ -13,7 +13,7 @@
       "title": "Luma Camera Overlay",
       "repository": "vibribbonee/luma-home-webos",
       "icon": "src/com.spinoff.lumahome.overlay/icon.png",
-      "description": "Home Assistant launcher and overlays",
+      "description": "Quick panel, camera and notification overlays for Luma Home.",
       "prerelease": true
     },
     {
