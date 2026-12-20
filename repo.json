@@ -57,14 +57,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.3.26",
+        "version": "0.4.0",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.21.4/com.webosbrew.panelcomfort_0.3.26_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.0/com.webosbrew.panelcomfort_0.4.0_all.ipk",
         "ipkHash": {
-          "sha256": "7ffdb2d1c6658a5dfc210390a3803b06f60a6a059bf413a3b9e2a81ea9f1fd28"
+          "sha256": "501213e12a54644be37b0c68dcb076572e1971486f322be0570e09adb7830257"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
