@@ -51,14 +51,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.3.24",
+        "version": "0.3.25",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.21.0/com.webosbrew.panelcomfort_0.3.24_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.21.1/com.webosbrew.panelcomfort_0.3.25_all.ipk",
         "ipkHash": {
-          "sha256": "780fcf77341adfec94c6b10a585163289ce90321598e6ae7b3455d7f95fb3c86"
+          "sha256": "9c30a1bcc2bb370184c45c64f20b1f5b80dccbffe2652943f1130b3c0f68875b"
         },
         "appDescription": "Scheduled panel brightness and Eye Comfort"
       }
