@@ -12,6 +12,10 @@
         "Room controls: lights, scenes and more from Home Assistant (optional).",
         "Works with LumaX on a Google TV Streamer.",
         "Needs a rooted TV."
+      ],
+      "screenshots": [
+        "docs/home.jpg",
+        "docs/room-controls.jpg"
       ]
     },
     {
@@ -39,6 +43,10 @@
         "Eye Comfort (warmer colours) in the evening.",
         "Movie Mode, ambient LED (HyperHDR) dimming and Home Assistant control.",
         "Keeps working with the app closed. Needs a rooted TV."
+      ],
+      "screenshots": [
+        "docs/tv-app.jpg",
+        "docs/schedule.jpg"
       ]
     },
     {
@@ -52,6 +60,9 @@
         "Watches the TV's Sound Out setting.",
         "Restores HDMI ARC/eARC when the output changes on its own.",
         "Needs a rooted TV."
+      ],
+      "screenshots": [
+        "docs/sound-out.jpg"
       ]
     }
   ]

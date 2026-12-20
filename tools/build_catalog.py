@@ -30,6 +30,9 @@ def description_page(package):
     lines = [f"<p>{html.escape(package['description'])}</p>"]
     if package.get("details"):
         lines.append("<ul>" + "".join(f"<li>{html.escape(line)}</li>" for line in package["details"]) + "</ul>")
+    for path in package.get("screenshots", []):
+        url = RAW.format(repository=package["repository"], path=path)
+        lines.append(f'<p><img src="{html.escape(url)}" alt="" style="max-width:100%;border-radius:8px"></p>')
     return "\n".join(lines) + "\n"
 
 
