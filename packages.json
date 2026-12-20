@@ -5,23 +5,41 @@
       "title": "Luma Home",
       "repository": "vibribbonee/luma-home-webos",
       "icon": "src/com.spinoff.lumahome/icon.png",
-      "description": "Launcher for your apps and HDMI inputs, with room controls. Links with LumaX on a Google TV Streamer; Home Assistant optional.",
-      "prerelease": true
+      "description": "Home screen for your apps and HDMI inputs, with room controls.",
+      "prerelease": true,
+      "details": [
+        "Big tiles for your apps and HDMI inputs, made for the remote.",
+        "Room controls: lights, scenes and more from Home Assistant (optional).",
+        "Works with LumaX on a Google TV Streamer.",
+        "Needs a rooted TV."
+      ]
     },
     {
       "id": "com.spinoff.lumahome.overlay",
       "title": "Luma Camera Overlay",
       "repository": "vibribbonee/luma-home-webos",
       "icon": "src/com.spinoff.lumahome.overlay/icon.png",
-      "description": "Quick panel, camera and notification overlays for Luma Home.",
-      "prerelease": true
+      "description": "Camera, quick panel and notification pop-ups for Luma Home.",
+      "prerelease": true,
+      "details": [
+        "Shows doorbell and camera feeds over whatever you are watching.",
+        "Quick panel and notifications from Home Assistant.",
+        "Install it together with Luma Home.",
+        "Needs a rooted TV."
+      ]
     },
     {
       "id": "com.webosbrew.panelcomfort",
       "title": "PanelComfort",
       "repository": "vibribbonee/panelcomfort-webos",
       "icon": "src/com.webosbrew.panelcomfort/icon.png",
-      "description": "Scheduled panel brightness and Eye Comfort"
+      "description": "Dims the screen in the evening and brightens it in the morning.",
+      "details": [
+        "Fades the backlight on a schedule, with the sun or with room light.",
+        "Eye Comfort (warmer colours) in the evening.",
+        "Movie Mode, ambient LED (HyperHDR) dimming and Home Assistant control.",
+        "Keeps working with the app closed. Needs a rooted TV."
+      ]
     },
     {
       "id": "org.webosbrew.arcguard",
@@ -29,7 +47,12 @@
       "repository": "vibribbonee/arcguard",
       "icon": "app/icon.png",
       "asset": "ARCGuard_(?P<version>[0-9][0-9.]*)\\.ipk",
-      "description": "Rooted webOS TV helper that monitors Sound Out and can cautiously restore HDMI ARC/eARC when the selected output changes."
+      "description": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it.",
+      "details": [
+        "Watches the TV's Sound Out setting.",
+        "Restores HDMI ARC/eARC when the output changes on its own.",
+        "Needs a rooted TV."
+      ]
     }
   ]
 }

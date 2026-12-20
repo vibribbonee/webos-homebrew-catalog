@@ -18,7 +18,7 @@ Homebrew Channel then offers updates whenever a new version is published.
 
 ## How it stays current
 
-Every hour, a GitHub Action reads each app's newest release that contains its IPK, records the version and SHA-256, and commits `repo.json` when anything changed. Pre-releases are included for Luma Home. To add an app, add it to [`packages.json`](packages.json).
+Every hour, a GitHub Action reads each app's newest release that contains its IPK, records the version and SHA-256, and commits `repo.json` when anything changed. Pre-releases are included for Luma Home. To add an app, add it to [`packages.json`](packages.json) with a one-line `description` and a few `details` lines; they become the text shown in Homebrew Channel.
 
 Run `tools/build_catalog.py` locally to rebuild the catalog, or `tools/build_catalog.py --check` to see whether it is current.
 

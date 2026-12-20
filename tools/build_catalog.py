@@ -11,6 +11,7 @@ Usage: tools/build_catalog.py [--check]
 Set GITHUB_TOKEN to avoid the unauthenticated API rate limit.
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -21,6 +22,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com/repos/{repository}/releases?per_page=50"
 RAW = "https://raw.githubusercontent.com/{repository}/main/{path}"
+CATALOG = "vibribbonee/webos-homebrew-catalog"
+
+
+def description_page(package):
+    """The details text the Homebrew Channel shows for an app (an HTML fragment)."""
+    lines = [f"<p>{html.escape(package['description'])}</p>"]
+    if package.get("details"):
+        lines.append("<ul>" + "".join(f"<li>{html.escape(line)}</li>" for line in package["details"]) + "</ul>")
+    return "\n".join(lines) + "\n"
+
+
+def description_path(package):
+    return f"apps/{package['id']}/full_description.html"
 MAX_IPK_BYTES = 100 * 1024 * 1024
 
 
@@ -87,7 +101,10 @@ def build(config, current):
         found = newest_ipk(package, cache[repository])
         if found is None:
             if package["id"] in previous:  # Keep the last good entry rather than dropping the app.
-                entries.append(previous[package["id"]])
+                entry = dict(previous[package["id"]])
+                entry["shortDescription"] = package["description"]
+                entry["fullDescriptionUrl"] = RAW.format(repository=CATALOG, path=description_path(package))
+                entries.append(entry)
             print(f"warning: no IPK release found for {package['id']}", file=sys.stderr)
             continue
         version, url = found
@@ -96,6 +113,9 @@ def build(config, current):
             "id": package["id"],
             "title": package["title"],
             "iconUri": icon,
+            # The Homebrew Channel lists shortDescription and opens fullDescriptionUrl for details.
+            "shortDescription": package["description"],
+            "fullDescriptionUrl": RAW.format(repository=CATALOG, path=description_path(package)),
             "manifest": {
                 "id": package["id"],
                 "title": package["title"],
@@ -118,12 +138,17 @@ def main():
     path = ROOT / "repo.json"
     current = json.loads(path.read_text()) if path.exists() else {}
     catalog = build(config, current)
-    if catalog == current:
+    pages = {ROOT / description_path(p): description_page(p) for p in config["packages"]}
+    stale_pages = [path for path, text in pages.items() if not path.exists() or path.read_text() != text]
+    if catalog == current and not stale_pages:
         print("repo.json is up to date")
         return 0
     if "--check" in sys.argv:
         print("repo.json is out of date")
         return 1
+    for page in stale_pages:
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(pages[page])
     path.write_text(json.dumps(catalog, indent=2) + "\n")
     for entry in catalog["packages"]:
         print(f"{entry['id']}: {entry['manifest']['version']}")
