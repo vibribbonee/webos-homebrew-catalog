@@ -15,14 +15,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.8",
+        "version": "0.7.9",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.8/com.spinoff.lumahome_0.7.8_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.9/com.spinoff.lumahome_0.7.9_all.ipk",
         "ipkHash": {
-          "sha256": "537b1aa55fa9e854a0a06252ff052027d2a5a54b598f30fa2def5215c8e34767"
+          "sha256": "758f3213c8e2d4bc0e66d1bfcdca2f4026b410fd744bf784a15a3e4571b38cd5"
         },
         "appDescription": "Home screen for your apps and HDMI inputs, with room controls."
       }
@@ -36,14 +36,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.8",
+        "version": "0.7.9",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.8/com.spinoff.lumahome.overlay_0.7.8_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.9/com.spinoff.lumahome.overlay_0.7.9_all.ipk",
         "ipkHash": {
-          "sha256": "9967c97c0d27faa2aafba7417436d4bbb353b2a36bc36ba48613d9813dc3211a"
+          "sha256": "c7763b47f570ba71682e8eab86866778f6e19e3270b40f395aaf1d2003fe16d8"
         },
         "appDescription": "Camera, quick panel and notification pop-ups for Luma Home."
       }
@@ -57,14 +57,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.4.0",
+        "version": "0.4.1",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.0/com.webosbrew.panelcomfort_0.4.0_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.1/com.webosbrew.panelcomfort_0.4.1_all.ipk",
         "ipkHash": {
-          "sha256": "501213e12a54644be37b0c68dcb076572e1971486f322be0570e09adb7830257"
+          "sha256": "5f0135ec08c4f4ff4881e4c291675634bc77be67d434a17327d11301d4787400"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
@@ -78,14 +78,14 @@
       "manifest": {
         "id": "org.webosbrew.arcguard",
         "title": "ARC Guard",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/arcguard/main/app/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/arcguard",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.0/ARCGuard_1.1.0.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.1/ARCGuard_1.1.1.ipk",
         "ipkHash": {
-          "sha256": "0fbc6db27097f38405630a5ee90efd5d92e2fff948d970baf3243189b739bc37"
+          "sha256": "9a1ab417de9212e6ef4be875ba175f144db1d9b7617cc5de0b853c56512bdca5"
         },
         "appDescription": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it."
       }
