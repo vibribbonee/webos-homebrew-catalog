@@ -62,7 +62,7 @@
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.1/com.webosbrew.panelcomfort_0.4.1_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.2/com.webosbrew.panelcomfort_0.4.1_all.ipk",
         "ipkHash": {
           "sha256": "5f0135ec08c4f4ff4881e4c291675634bc77be67d434a17327d11301d4787400"
         },
