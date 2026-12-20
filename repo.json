@@ -13,14 +13,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.3",
+        "version": "0.7.4",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.3/com.spinoff.lumahome_0.7.3_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.4/com.spinoff.lumahome_0.7.4_all.ipk",
         "ipkHash": {
-          "sha256": "fa83c77536df29e7bc2647baf5a7f3dfd2c4a151255690095a4ee881a73c017c"
+          "sha256": "9c1accab5c1209594d9df1c51c16da94f75a34ac83e62da43e1251720b9edc92"
         },
         "appDescription": "Launcher for your apps and HDMI inputs, with room controls. Links with LumaX on a Google TV Streamer; Home Assistant optional."
       }
@@ -32,14 +32,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.3",
+        "version": "0.7.4",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.3/com.spinoff.lumahome.overlay_0.7.3_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.4/com.spinoff.lumahome.overlay_0.7.4_all.ipk",
         "ipkHash": {
-          "sha256": "528eb5b2e706bb47033d1ce71ff192e39d4cf6167d03fd9865af04ad94b6c144"
+          "sha256": "938a84fdc8ad53b860339da6c14b78855a88a7c9d358034c9ecc8e32ad96a9b8"
         },
         "appDescription": "Quick panel, camera and notification overlays for Luma Home."
       }
