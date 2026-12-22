@@ -78,14 +78,14 @@
       "manifest": {
         "id": "org.webosbrew.arcguard",
         "title": "ARC Guard",
-        "version": "1.1.3",
+        "version": "1.1.4",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/arcguard/main/app/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/arcguard",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.3/ARCGuard_1.1.3.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.4/ARCGuard_1.1.4.ipk",
         "ipkHash": {
-          "sha256": "2e77d5d4fcec3def7c14548536bb7eb715e02342ae58e6cd6e7c45b6e0ccdb27"
+          "sha256": "fadb840d5b925be9b1739ff7ed4f0ab77dd19444828780a9e3015eb1a2b74436"
         },
         "appDescription": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it."
       }
