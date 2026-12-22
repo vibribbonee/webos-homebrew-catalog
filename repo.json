@@ -57,14 +57,14 @@
       "manifest": {
         "id": "com.webosbrew.panelcomfort",
         "title": "PanelComfort",
-        "version": "0.4.4",
+        "version": "0.4.5",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.23.0/com.webosbrew.panelcomfort_0.4.4_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.23.1/com.webosbrew.panelcomfort_0.4.5_all.ipk",
         "ipkHash": {
-          "sha256": "beb3df3684379847a909096fa26caea3a4a34d6c8690efa1ff7cb5236abd66b4"
+          "sha256": "e3a3a19cfe5cc98f97db12f2369033ba4100ad2ef34b1b1fd24f9cbbd98c329e"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
@@ -78,14 +78,14 @@
       "manifest": {
         "id": "org.webosbrew.arcguard",
         "title": "ARC Guard",
-        "version": "1.1.2",
+        "version": "1.1.3",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/arcguard/main/app/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/arcguard",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.2/ARCGuard_1.1.2.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/arcguard/releases/download/v1.1.3/ARCGuard_1.1.3.ipk",
         "ipkHash": {
-          "sha256": "550e7e8eeefbae743d2e73d3135935f34ee3569f2c3cc6cffebe54de2722f4f9"
+          "sha256": "2e77d5d4fcec3def7c14548536bb7eb715e02342ae58e6cd6e7c45b6e0ccdb27"
         },
         "appDescription": "Switches Sound Out back to HDMI ARC/eARC when the TV changes it."
       }
