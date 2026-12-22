@@ -15,14 +15,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome",
         "title": "Luma Home",
-        "version": "0.7.11",
+        "version": "0.7.12",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.11/com.spinoff.lumahome_0.7.11_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.12/com.spinoff.lumahome_0.7.12_all.ipk",
         "ipkHash": {
-          "sha256": "e163d668eac5792581126b5f087a29a5aaea6144923e387e57b8d29c76cd2625"
+          "sha256": "7e1c5b2fcd31626ba2eaebeaed77e975b2de981fa0846918bab816098688c124"
         },
         "appDescription": "Home screen for your apps and HDMI inputs, with room controls."
       }
@@ -36,14 +36,14 @@
       "manifest": {
         "id": "com.spinoff.lumahome.overlay",
         "title": "Luma Camera Overlay",
-        "version": "0.7.11",
+        "version": "0.7.12",
         "type": "web",
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/luma-home-webos/main/src/com.spinoff.lumahome.overlay/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/luma-home-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.11/com.spinoff.lumahome.overlay_0.7.11_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/luma-home-webos/releases/download/v0.7.12/com.spinoff.lumahome.overlay_0.7.12_all.ipk",
         "ipkHash": {
-          "sha256": "27158d8f1e512a77a34196245c145036a9597c0351acd75e5e4cbbe8a70251f4"
+          "sha256": "5aa901e6c8d79fd12c7fe96ce47bd0ce5abc25d71cf4612b4902df0ac50ed33e"
         },
         "appDescription": "Camera, quick panel and notification pop-ups for Luma Home."
       }
@@ -62,9 +62,9 @@
         "iconUri": "https://raw.githubusercontent.com/vibribbonee/panelcomfort-webos/main/src/com.webosbrew.panelcomfort/icon.png",
         "sourceUrl": "https://github.com/vibribbonee/panelcomfort-webos",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.3/com.webosbrew.panelcomfort_0.4.2_all.ipk",
+        "ipkUrl": "https://github.com/vibribbonee/panelcomfort-webos/releases/download/v1.22.4/com.webosbrew.panelcomfort_0.4.2_all.ipk",
         "ipkHash": {
-          "sha256": "808210a450f65b0b8d93cd6e6b9571171e7426aa9bc27887d12f37a4f76e8039"
+          "sha256": "1256b8fb9149ca9009fb84afbfbdbf0b76c778f5de2720908128f3509f825d2b"
         },
         "appDescription": "Dims the screen in the evening and brightens it in the morning."
       }
